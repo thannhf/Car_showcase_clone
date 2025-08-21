@@ -1,5 +1,7 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+# Build and Deploy a Modern Next.js Application | React, Next JS, TypeScript, Tailwind CSS, Rapid API Cars, deploy vecel
+
 ## Getting Started
 
 First, run the development server:
@@ -13,6 +15,7 @@ pnpm dev
 # or
 bun dev
 ```
+RapidAPI Cars API: https://rapidapi.com/apininjas/api/cars-by-api-ninjas
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
